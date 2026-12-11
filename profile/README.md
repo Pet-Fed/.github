@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PetFed, India's biggest pet festival" width="100%" />
+  <img src="assets/banner.png" alt="Pet Fed, India's biggest pet festival" width="100%" />
 </p>
 
 <h3 align="center">Where pets and their people come together <img src="assets/icons/paw.svg" width="20" height="20" align="top" alt="" /></h3>
 
 <p align="center">
-  India's biggest pet festival, now going multinational. PetFed brings pet parents,<br />
+  India's biggest pet festival, now going multinational. Pet Fed brings pet parents,<br />
   brands and vets together at events across the country, with an app for tickets,<br />
   rewards and pet profiles.
 </p>
@@ -19,19 +19,19 @@
 
 <br />
 
-<h2 align="center">The PetFed family</h2>
+<h2 align="center">The Pet Fed family</h2>
 
-<p align="center">PetFed brings pet lovers together. Flying Fur brings grooming to their door.</p>
+<p align="center">Pet Fed brings pet lovers together. Flying Fur brings grooming to their door.</p>
 
 <br />
 
-## <img src="assets/icons/build.svg" width="22" height="22" align="top" alt="" />&nbsp; PetFed
+## <img src="assets/icons/build.svg" width="22" height="22" align="top" alt="" />&nbsp; Pet Fed
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="assets/petfed/mascot.png" width="220" alt="A smiling dog in sunglasses and a PetFed bandana" />
-      <h3>PetFed app</h3>
+      <img src="assets/petfed/mascot.png" width="220" alt="A smiling dog in sunglasses and a Pet Fed bandana" />
+      <h3>Pet Fed app</h3>
       <p>Event tickets, a rewards wallet, pet profiles and Free Desi adoption applications, on iOS and Android.</p>
     </td>
     <td width="33%" align="center" valign="top">
@@ -40,7 +40,7 @@
       <p>The operations dashboard behind every festival: events, customers, payments and reporting.</p>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/petfed/indie.png" width="220" alt="An Indian dog in yellow sunglasses and a PetFed bandana" />
+      <img src="assets/petfed/indie.png" width="220" alt="An Indian dog in yellow sunglasses and a Pet Fed bandana" />
       <h3>Merchant dashboard</h3>
       <p>Live sales, payments and settlement for our stall partners, built mobile-first for the event floor.</p>
     </td>
