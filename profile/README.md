@@ -19,27 +19,63 @@
 
 <br />
 
-## <img src="assets/icons/build.svg" width="22" height="22" align="top" alt="" />&nbsp; What we build
+<h2 align="center">The PetFed family</h2>
+
+<p align="center">PetFed brings pet lovers together. Flying Fur brings grooming to their door.</p>
+
+<br />
+
+## <img src="assets/icons/build.svg" width="22" height="22" align="top" alt="" />&nbsp; PetFed
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <img src="assets/icons/app.svg" width="48" height="48" alt="" />
+    <td width="33%" align="center" valign="top">
+      <img src="assets/petfed/mascot.png" width="220" alt="A smiling dog in sunglasses and a PetFed bandana" />
       <h3>PetFed app</h3>
-      <p>For iOS and Android. Event tickets, a rewards wallet, pet profiles and Free Desi adoption applications, all in one place.</p>
+      <p>Event tickets, a rewards wallet, pet profiles and Free Desi adoption applications, on iOS and Android.</p>
     </td>
-    <td width="33%" valign="top">
-      <img src="assets/icons/admin.svg" width="48" height="48" alt="" />
+    <td width="33%" align="center" valign="top">
+      <img src="assets/petfed/rewards.png" width="220" alt="A French bulldog in gold sunglasses" />
       <h3>Admin console</h3>
       <p>The operations dashboard behind every festival: events, customers, payments and reporting.</p>
     </td>
-    <td width="33%" valign="top">
-      <img src="assets/icons/merchant.svg" width="48" height="48" alt="" />
+    <td width="33%" align="center" valign="top">
+      <img src="assets/petfed/indie.png" width="220" alt="An Indian dog in yellow sunglasses and a PetFed bandana" />
       <h3>Merchant dashboard</h3>
-      <p>For our stall partners. Live sales, payments and settlement, built mobile-first for the event floor.</p>
+      <p>Live sales, payments and settlement for our stall partners, built mobile-first for the event floor.</p>
     </td>
   </tr>
 </table>
+
+<br />
+
+## <img src="assets/icons/paw.svg" width="22" height="22" align="top" alt="" />&nbsp; Flying Fur
+
+<p align="center">
+  <img src="assets/flying-fur/banner.png" alt="Flying Fur: pet grooming at your doorstep" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/flying-fur/doorstep.png" width="220" alt="A Flying Fur grooming van" />
+      <h3>At your doorstep</h3>
+      <p>Grooming vans come to the pet parent, with everything needed for a bath and a trim on board.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/flying-fur/care.png" width="220" alt="A dog wrapped in towels after a bath" />
+      <h3>Spa-day care</h3>
+      <p>Every pet has a profile with breed and size, so each visit is planned around them.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/flying-fur/booking.png" width="220" alt="A happy dog waving" />
+      <h3>Booked with ease</h3>
+      <p>Van scheduling, WhatsApp updates and online payments, all run from one console we build.</p>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 ## <img src="assets/icons/stack.svg" width="22" height="22" align="top" alt="" />&nbsp; Built with
 
