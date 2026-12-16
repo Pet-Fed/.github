@@ -77,6 +77,20 @@
 
 <br />
 
+## <img src="assets/icons/stack.svg" width="22" height="22" align="top" alt="" />&nbsp; Our repositories
+
+| Repository | What it is |
+| --- | --- |
+| `petfed-backend` | The Pet Fed API: customer accounts, wallet and rewards, event ticketing, Free Desi applications and the Shopify store link |
+| `petfed-mobile` | The Pet Fed app for iOS and Android |
+| `petfed-admin` | The operations console for the Pet Fed team |
+| `petfed-merchant` | The dashboard stall partners use to follow their sales |
+| `flyingfur-backend` | The Flying Fur API: bookings, vans and slots, customers and pets, services, prices and payments |
+| `flyingfur-admin` | The Flying Fur operations console: van day board, bookings, customers and pets, team access |
+| `petfed-app-link` | [app.petfed.org](https://app.petfed.org), one download link that opens the right app store for each phone |
+
+<br />
+
 ## <img src="assets/icons/stack.svg" width="22" height="22" align="top" alt="" />&nbsp; Built with
 
 <p>
