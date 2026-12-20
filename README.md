@@ -1,7 +1,7 @@
 # Pet-Fed/.github
 
-This repository holds the public profile page of the **Pet-Fed** GitHub organisation. Its
-only job today is the page anyone sees at
+This repository holds the organisation-wide rules (`CONTRIBUTING.md`) and the public profile
+page of the **Pet-Fed** GitHub organisation, the page anyone sees at
 [github.com/Pet-Fed](https://github.com/Pet-Fed): what Pet Fed and Flying Fur are, the
 products the team builds, and how to get in touch.
 
@@ -18,6 +18,7 @@ other Pet-Fed repositories depends on it. Editing it only changes the profile pa
 | `profile/assets/flying-fur/` | The Flying Fur banner and the pictures for its three cards (`doorstep.png`, `care.png`, `booking.png`). |
 | `profile/assets/icons/` | Small line icons beside the section headings: `paw`, `build`, `stack`, `contact` and `heart`. |
 | `README.md` | This guide. It is not shown on the profile page. |
+| `CONTRIBUTING.md` | The rules every Pet-Fed project follows, including how cloud resources are named. |
 
 ## Who sees it
 
