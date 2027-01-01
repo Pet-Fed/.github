@@ -5,8 +5,9 @@ page of the **Pet-Fed** GitHub organisation, the page anyone sees at
 [github.com/Pet-Fed](https://github.com/Pet-Fed): what Pet Fed and Flying Fur are, the
 products the team builds, and how to get in touch.
 
-It contains no code, no automated workflows and no shared templates, so nothing in the
-other Pet-Fed repositories depends on it. Editing it only changes the profile page.
+It contains no code, no automated workflows and no issue or pull request templates.
+`CONTRIBUTING.md` is the one file other repositories rely on: GitHub shows it in every
+Pet-Fed repository that has no `CONTRIBUTING.md` of its own.
 
 ## What is inside
 
@@ -39,10 +40,10 @@ publicly: no passwords, keys, customer details, internal links or unreleased pla
 4. Preview the file on GitHub (the Preview tab while editing) before saving, then open
    [github.com/Pet-Fed](https://github.com/Pet-Fed) to check the result.
 
-## Adding organisation-wide files later
+## Organisation-wide files
 
-GitHub also lets this repository supply default files for every Pet-Fed repository that
-does not have its own, for example issue and pull request templates (in a `.github/`
-folder here), `SECURITY.md`, `CONTRIBUTING.md` or reusable GitHub Actions workflows. None
-of these exist yet. If any are added, list them in the table above so everyone knows other
-repositories now rely on this one.
+GitHub lets this repository supply default files for every Pet-Fed repository that does not
+have its own. `CONTRIBUTING.md` is the only one so far. Others, for example issue and pull
+request templates (in a `.github/` folder here), `SECURITY.md` or reusable GitHub Actions
+workflows, can be added the same way. List any new one in the table above so everyone knows
+other repositories rely on it.
